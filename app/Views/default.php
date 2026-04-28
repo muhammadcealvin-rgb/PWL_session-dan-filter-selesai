@@ -1,0 +1,1 @@
+<p>Toko ini menjual barang elektronik dengan harga terjangkau</p>
